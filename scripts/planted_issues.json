@@ -1,0 +1,8 @@
+{
+  "duplicate_payments": 1106,
+  "orphan_device_payments": 335,
+  "late_arriving_payments": 2235,
+  "negative_amounts": 112,
+  "messy_region_names": 250,
+  "null_phones": 150
+}
